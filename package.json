@@ -1,0 +1,14 @@
+{
+  "name": "navbard-website",
+  "version": "1.0.0",
+  "description": "NavBard landing page – Node.js + Express",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "engines": { "node": ">=18" }
+}

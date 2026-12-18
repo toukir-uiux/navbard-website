@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NavBard – Branding, UI/UX Design & Development</title>
+<meta name="description" content="NavBard is one creative partner for branding, UI/UX design and development. Strategy, identity, design and digital execution under one team.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23e4122b'/><path d='M5 22c4-10 8-12 11-6s7 2 11-8' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Special+Gothic:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav-wrap">
+  <nav class="nav container" aria-label="Main">
+    <a href="#top" class="logo" aria-label="NavBard home">
+      <img src="logo.svg" alt="NavBard" width="177" height="36">
+    </a>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#works">Featured Works</a></li>
+    </ul>
+    <a href="#contact" class="btn btn-sm nav-cta">Contact us</a>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
+  </nav>
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <a href="#services">Services</a>
+    <a href="#works">Featured Works</a>
+    <a href="#contact">Contact us</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero container">
+    <img class="hero-img" src="hero.png" alt="Five-star rated NavBard team looking up at the stars" width="800" height="340">
+
+    <div class="hero-copy">
+    <h1>Your Next Stage of Business<br>Starts With The Right Team</h1>
+    <ul class="pillars">
+      <li>One Creative Partner</li>
+      <li>One Connected Team</li>
+      <li>One Clear Direction</li>
+    </ul>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services container" id="services">
+    <h2 class="center">Industry Level Solutions</h2>
+    <p class="lead center">Strategy, identity, design, and digital execution under one team.</p>
+
+    <div class="service-grid">
+      <article class="service-card">
+        <img class="ico" src="branding.svg" alt="" width="48" height="48">
+        <h3>Branding</h3>
+        <ul>
+          <li>Brand Strategy &amp; Identity</li><li>Brand Guidelines</li><li>Logo Design</li><li>Visual Systems</li><li>Marketing Collateral</li><li>Packaging &amp; Print items</li>
+        </ul>
+      </article>
+      <article class="service-card">
+        <img class="ico" src="ux-design.svg" alt="" width="48" height="48">
+        <h3>UI/UX Design</h3>
+        <ul>
+          <li>Website</li><li>SAAS</li><li>MVP design</li><li>Web App &amp; Mobile App</li><li>Ecommerce</li><li>B2B Platform</li>
+        </ul>
+      </article>
+      <article class="service-card">
+        <img class="ico" src="development.svg" alt="" width="48" height="48">
+        <h3>Development</h3>
+        <ul>
+          <li>Website</li><li>Landing pages</li><li>SAAS Development</li><li>Web &amp; Mobile App</li><li>Custom applications</li><li>Webflow, Shopify &amp; Wordpress</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="process container">
+    <div class="process-copy">
+      <h2>Your Business Has a Bigger Story. We’ll Help You Tell It.</h2>
+      <ol class="steps">
+        <li><span class="num">1</span><div><h3>Send a Message</h3><p>Have any project ideas, contact us via the email.</p></div></li>
+        <li><span class="num">2</span><div><h3>Let’s talk about it</h3><p>Chat or Book A Meeting online for conversations.</p></div></li>
+        <li><span class="num">3</span><div><h3>Get Estimation</h3><p>Get a free consultation for your project.</p></div></li>
+        <li><span class="num">4</span><div><h3>Let’s build</h3><p>Bring your project to life and watch it outshine.</p></div></li>
+      </ol>
+      <a href="#contact" class="btn btn-lg">Let’s Start Now!</a>
+    </div>
+
+    <figure class="puzzle">
+      <img src="puzzle.png" alt="Two hands fitting colourful puzzle pieces together" width="560" height="720">
+    </figure>
+  </section>
+
+  <!-- WORKS -->
+  <section class="works" id="works">
+    <div class="container works-head">
+      <h2>Our Featured Works</h2>
+      <div class="arrows">
+        <button class="arrow" data-dir="-1" aria-label="Previous project" disabled><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button class="arrow" data-dir="1" aria-label="Next project"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+    </div>
+
+    <div class="track-wrap">
+      <div class="track" id="track" tabindex="0" aria-label="Featured works">
+        <a class="work" href="https://www.behance.net/gallery/259839903/MAPA-Pet-Food-Company-Branding-Website-UIUX-Design" target="_blank" rel="noopener noreferrer">
+          <div class="thumb"><img src="mapa.png" alt="MAPA pet food branding with dogs and cats in a meadow" width="600" height="400" loading="lazy"></div>
+          <div class="work-foot"><span>MAPA - Branding &amp; Website Design</span><svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 15 15 5M7 5h8v8"/></svg></div>
+        </a>
+
+        <a class="work" href="https://www.behance.net/gallery/215915573/WiseWallet-Expense-Tracking-Mobile-App" target="_blank" rel="noopener noreferrer">
+          <div class="thumb"><img src="wisewallet.png" alt="WiseWallet expense tracking mobile app screens" width="600" height="400" loading="lazy"></div>
+          <div class="work-foot"><span>WiseWallet - Mobile App</span><svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 15 15 5M7 5h8v8"/></svg></div>
+        </a>
+
+        <a class="work" href="https://www.behance.net/gallery/250530949/Majlis-Restaurant-Brand-Guideline-Visual-Identity" target="_blank" rel="noopener noreferrer">
+          <div class="thumb"><img src="majlis.png" alt="Majlis restaurant storefront with brand signage" width="600" height="400" loading="lazy"></div>
+          <div class="work-foot"><span>Majlis - Branding &amp; Web Platform</span><svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 15 15 5M7 5h8v8"/></svg></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact container" id="contact">
+    <div class="contact-card">
+      <div class="contact-copy">
+        <h2>Have Ideas Worth Building? Request a Quote for Free</h2>
+        <ul class="ticks">
+          <li>One Team</li><li>One System</li><li>Built to Convert</li><li>Clear Accountability</li>
+        </ul>
+      </div>
+
+      <form id="contact-form" class="form" novalidate>
+        <div class="field"><input id="name" name="name" type="text" placeholder="Full name*" autocomplete="name" required aria-label="Full name"><small class="err" data-for="name"></small></div>
+        <div class="field"><input id="phone" name="phone" type="tel" placeholder="Phone number*" autocomplete="tel" required aria-label="Phone number"><small class="err" data-for="phone"></small></div>
+        <div class="field"><input id="email" name="email" type="email" placeholder="Email address*" autocomplete="email" required aria-label="Email address"><small class="err" data-for="email"></small></div>
+        <div class="field"><input id="company" name="company" type="text" placeholder="Company/Organization name (optional)" autocomplete="organization" aria-label="Company or organization name"></div>
+        <div class="field"><textarea id="message" name="message" rows="4" placeholder="Write something about your idea..." aria-label="Your idea"></textarea></div>
+        <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="form-foot">
+          <p class="status" id="status" role="status" aria-live="polite"></p>
+          <button class="btn btn-lg" type="submit" id="send">Send Message</button>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container foot-grid">
+    <div class="foot-brand">
+      <p class="foot-title">Let's make it<br>happen together.</p>
+      <a class="mail" href="mailto:hello@navbard.com">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6.5L20.5 7"/></svg>
+        hello@navbard.com
+      </a>
+    </div>
+    <div class="foot-right">
+      <nav class="foot-links" aria-label="Footer">
+        <a href="#top">Home</a><a href="#works">Case Studies</a><a href="#services">Services</a><a href="#contact">Contact Us</a>
+      </nav>
+      <div class="socials">
+        <a href="#" aria-label="Behance">Bē</a>
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="#fff"/></svg></a>
+        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" width="18" height="18" fill="#fff"><path d="M13.5 21v-8h2.7l.4-3.2h-3.1V7.9c0-.9.3-1.5 1.6-1.5h1.7V3.5c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.1v2.3H7.7V13h2.7v8z"/></svg></a>
+        <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="18" height="18" fill="#fff"><path d="M4 9h3.500v11H4zM5.700 3.600a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM10 9h3.300v1.500c.5-.9 1.700-1.800 3.400-1.800 3.500 0 4.100 2.300 4.100 5.300V20h-3.500v-5.300c0-1.300 0-2.900-1.800-2.900s-2 1.400-2 2.800V20H10z"/></svg></a>
+      </div>
+    </div>
+  </div>
+  <div class="wordmark" aria-hidden="true">NavBard</div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
